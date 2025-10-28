@@ -1,0 +1,49 @@
+.container {
+}
+
+.title {
+  font-size: 50px;
+  margin-bottom: 50px;
+  text-align: center;
+}
+.content {
+  display: flex;
+  gap: 100px;
+  align-items: center;
+}
+.imgContainer {
+  position: relative;
+  flex: 1;
+  height: 400px;
+}
+.imge {
+  object-fit: contain;
+  animation: move 3s ease infinite alternate;
+}
+@keyframes move {
+  from {
+    transform: translateY(-20px) scale(0.9);
+  }
+  to {
+    transform: translateY(0px);
+  }
+}
+
+.form {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 10px;
+}
+.input {
+  padding: 7px 17px;
+  background-color: transparent;
+  border: 3px solid #bbb;
+  border-radius: 3px;
+}
+.textarea {
+  border-radius: 3px;
+  background-color: transparent;
+  padding: 7px 12px;
+  border: 3px solid #bbb;
+}

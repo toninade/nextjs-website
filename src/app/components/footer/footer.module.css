@@ -1,0 +1,22 @@
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 50px;
+}
+.sectionOne {
+  display: flex;
+  flex: 1;
+}
+
+.sectionTwo {
+  display: flex;
+  flex: 1;
+  gap: 5px;
+  justify-content: flex-end;
+}
+
+.sectionTwo img {
+  cursor: pointer;
+  opacity: 0.6;
+}

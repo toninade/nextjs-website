@@ -1,0 +1,50 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 50;
+}
+.imgcontainer {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 300px;
+}
+.aboutimg {
+  filter: grayscale(100%);
+  object-fit: cover;
+  position: absolute;
+}
+.imgText {
+  position: absolute;
+  bottom: 20px;
+  background-color: #53c28b;
+  left: 20px;
+  color: white;
+}
+.textcontainer {
+  display: flex;
+  justify-content: center;
+  padding: 30px 10px;
+  gap: 100px;
+}
+
+.item {
+  display: flex;
+  gap: 30px;
+  flex-direction: column;
+  flex: 1;
+}
+
+.title {
+  margin-bottom: 20px;
+}
+.subtitle {
+  color: white;
+}
+.desc {
+  color: #bbb;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
